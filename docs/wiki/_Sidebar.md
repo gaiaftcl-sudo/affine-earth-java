@@ -9,6 +9,10 @@
 - [VQZ2 Sovereign Vault and git-affine](VQZ2-Sovereign-Vault-And-Git-Affine)
 - [Y2K Float-Shear Remediation Playbook](Y2K-Float-Shear-Remediation-Playbook)
 - [HowTo Live System Backup and Bare-Metal Recovery](HowTo-Live-System-Backup-And-BareMetal-Recovery)
+- [Dec 2026 Multimodal 3D Humanoid and 12-Stem Parity](Dec2026-Multimodal-World-3D-Humanoid-And-12Stem-Parity)
+- [WebRTC Streaming Arenas and 12-Stem De-Mix](WebRTC-Streaming-Arenas-And-12Stem-DeMix)
+- [Case Study: World Models, Kinematic Try-On and 12-Stem Autopsy](CaseStudy-World-Models-Kinematic-TryOn-And-12Stem-Autopsy)
+- [PoCoRA GVRM Skeletal Splats and JiT-World Spaces](PoCoRA-GVRM-Skeletal-Splats-And-JiT-World-Spaces)
 
 **Reference**
 - [BigRat and VQbit Reference](BigRat-And-VQbit-Reference)
