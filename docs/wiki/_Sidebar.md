@@ -17,6 +17,9 @@
 - [Desktop Co-Pilot Telestrator vs Cloud Computer Use](Desktop-CoPilot-Telestrator-Vs-Cloud-Computer-Use)
 - [Abacus RouteLLM Provider and 3DCodeBench](Abacus-RouteLLM-Provider-And-3DCodeBench)
 - [3D-JEPA and LocAvatar Identity-Lock Autopsy](3D-JEPA-And-LocAvatar-Identity-Lock-Autopsy)
+- [Kling 4.5 and Seedance 2.6 vs Affine Zero-Float Studio](Kling45-And-Seedance26-Vs-Affine-ZeroFloat-Studio)
+- [PixVerse V7, Muse 2 and Glimmer 1.5 vs Affine Cartridge](PixVerseV7-Muse2-And-Glimmer15-Vs-Affine-Cartridge)
+- [Study 135: OpenAI ATG vs Affine UUM-8D](Study-135-OpenAI-ATG-vs-Affine-UUM8D)
 
 **Reference**
 - [BigRat and VQbit Reference](BigRat-And-VQbit-Reference)
