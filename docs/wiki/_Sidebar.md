@@ -20,6 +20,8 @@
 - [Kling 4.5 and Seedance 2.6 vs Affine Zero-Float Studio](Kling45-And-Seedance26-Vs-Affine-ZeroFloat-Studio)
 - [PixVerse V7, Muse 2 and Glimmer 1.5 vs Affine Cartridge](PixVerseV7-Muse2-And-Glimmer15-Vs-Affine-Cartridge)
 - [Study 135: OpenAI ATG vs Affine UUM-8D](Study-135-OpenAI-ATG-vs-Affine-UUM8D)
+- [Global Evaluator Exam Matrix: AA, Vals AI, Epoch ECI and SEAL](Global-Evaluator-Exam-Matrix-AA-Vals-Epoch-SEAL)
+- [Civic Shield ExploitBench-17, Cobot Minis and Emergent Duplex Autopsy](Civic-Shield-ExploitBench17-Cobot-Minis-And-Emergent-Duplex-Autopsy)
 
 **Reference**
 - [BigRat and VQbit Reference](BigRat-And-VQbit-Reference)
