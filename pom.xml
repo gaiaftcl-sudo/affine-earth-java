@@ -8,4 +8,5 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
   </properties>
   <developers><developer><email>rick_gillespie@affine.earth</email></developer></developers>
+  <url>https://github.com/affine-earth/affine-earth-java/wiki</url>
 </project>

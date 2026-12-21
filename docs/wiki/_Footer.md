@@ -1,0 +1,1 @@
+Affine.Earth Zero-Float ASC-1.0 · Platform `affine-earth-java` · Wasm SHA-256 `ca810c32314bab96ab3e1567a95740bfb04d071809a1fdf22c24b886e9e8e472` · Founder Key Gate: `rick_gillespie@affine.earth` · [Fault Gates](Fault-Gate-Troubleshooting) · [Release Suite](Release-Validation-Test-Suite)

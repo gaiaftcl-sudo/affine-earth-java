@@ -1,0 +1,47 @@
+# Affine.Earth
+
+> Pure zero-float `M8 = S4 x C4` sovereign vQbit platform (`705,600,000 Hz` Flicks, `FLOAT_OPCODES == 0`) with 11 Diátaxis-organized GitHub Wikis, executable 7-Gate (`G1..G7`) Release Validation Test Suites, 12 Canonical Cross-Language Golden Vectors, Y2K Float-Shear Remediation Playbook (`F1..F5`), Corporate Entropy Licensing Tiers, `VQZ1`/`VQZ2` sovereign compression, `git-affine` clean/smudge/textconv vaults, and `DATA_SCIENCE_MOE_V1` zero-persist streaming.
+
+Base URL: https://github.com/affine-earth/affine-earth-java/wiki
+
+### Core Invariants & Cryptographic Anchors
+- `llms.txt` Specification: v2.1 (November 2026) — zero deprecated `## Optional` section.
+- Canonical `.m8wasm` SHA-256 Lock: `79d67be9fee77f8dc3324c1fed6820fbff4844adfbabe8f57c94ed2bdcf0c098`
+- Founder Key Gate: `rick_gillespie@affine.earth` (shared `0600` CLI Vault `~/.config/affine-earth/credentials.json`; Tier 0 starter grant `$25.00` = `25,000,000 microUSD`)
+
+### Local CLI, HTTP & MCP Discovery
+- HTTP Endpoints: `/llms.txt`, `/llms-full.txt`, `/v1/wiki/catalog`, `/v1/wiki/test-vectors`, `/v1/wiki/:platform/:slug`
+- Local CLI: `affine wiki <list|read|search|gate|open|verify-release>` & `affine remediate <repo>`
+- MCP Resources: `resources/list` & `resources/read` (`affine://wiki/<platform>/<slug>`)
+
+## 11 Platform GitHub Wikis
+
+- [affine-earth (Master 4-OS Cobot Platform)](https://github.com/affine-earth/affine-earth/wiki): Swift 6.4 / `.m8wasm` across macOS, iOS, Linux aarch64, and ChromeOS MV3.
+- [affine-earth-py (Python SDK)](https://github.com/affine-earth/affine-earth-py/wiki): Python `>= 3.11` wheel + `affine-courts.m8wasm` + Gate `-32501` float veto + `vqbit_zip`.
+- [affine-earth-r (R CRAN Package)](https://github.com/affine-earth/affine-earth-r/wiki): R 4.x CRAN package with zero-float C/Wasm bridge (`objdump -d` ARM64 FP == 0).
+- [affine-earth-excel (Excel Add-In)](https://github.com/affine-earth/affine-earth-excel/wiki): Office.js Shared Runtime `EntityCellValue` custom functions + 4 primitive `.m8wasm` exports.
+- [affine-earth-js (JS/TS/Node/MCP SDK)](https://github.com/affine-earth/affine-earth-js/wiki): Node `>= 20` ESM `BigRat`/`VQbit`, `git-affine`, `affine wiki`, and stdio MCP (`resources/list`, `resources/read`).
+- [affine-earth-java (Java 21 JVM SDK)](https://github.com/affine-earth/affine-earth-java/wiki): Pure-JVM zero-float bytecode verified by `javap -c` (`JVM_FP == 0`).
+- [affine-earth-dotnet (.NET 9 / C# SDK)](https://github.com/affine-earth/affine-earth-dotnet/wiki): .NET 9.0 + Roslyn `AFF32501` compile-time IEEE-754 rejection analyzer.
+- [affine-earth-go (Go 1.23 Static SDK)](https://github.com/affine-earth/affine-earth-go/wiki): `CGO_ENABLED=0` static binary + `0600` shared vault CLI.
+- [affine-earth-rs (Rust `#![no_std]` Crate)](https://github.com/affine-earth/affine-earth-rs/wiki): `#![no_std]` zero-float `BigRat`/`VQbit` crate + `cargo-affine` + negative `From<f64>` compile proof.
+- [pg-affine-courts (PostgreSQL C Extension)](https://github.com/affine-earth/pg-affine-courts/wiki): PGXS zero-float C extension (`affine_split_sweep`, `affine_vqbit_zip`, `bigrat::float8` cast ban).
+- [affine-drift-gate-action (CI Drift-Gate Action)](https://github.com/affine-earth/affine-drift-gate-action/wiki): GitHub/GitLab CI V8 Wasm zero-float & `filter=affine-vqz2` git index gate.
+
+## Corporate Playbooks & Remediation Guides
+
+- [Y2K Float-Shear Remediation Playbook](https://github.com/affine-earth/affine-earth/wiki/Y2K-Float-Shear-Remediation-Playbook): 5 float-hazard classes (`F1` Conservation Leak, `F2` `NaN` Singularity, `F3` Matrix Inversion Shear, `F4` Non-Associative Reduction Drift, `F5` Epsilon Band-Aids), `affine remediate <repo>`, and 10-language public GitHub remediation path.
+- [Corporate Entropy and Licensing Tiers](https://github.com/affine-earth/affine-earth/wiki/Corporate-Entropy-And-Licensing-Tiers): 4-tier prepaid commercial model (Tier 0 `$0` PolyForm + `$25.00` grant; Tier 1 `$15k-$35k` audit; Tier 2 `$75k-$180k/yr`; Tier 3 `$350k-$1.5M+/yr` global enterprise across 6 high-propensity industries).
+
+## 7 Release Validation Gates (`G1..G7`) & 12 Golden Vectors
+
+- [Release Validation Test Suite](https://github.com/affine-earth/affine-earth/wiki/Release-Validation-Test-Suite): Copy-pasteable native Unit + Functional suites verifying `G1` Wasm SHA/FP=0, `G2` 256-bit `BigRat` cancellation, `G3` `-32501` float traps, `G4` `VQbit` quadrance & Split-Sweep, `G5` CRT Gram + 0-persist CERN streaming, `G6` `VQZ1`/`VQZ2` + `git-affine`, and `G7` `0600` vault permissions.
+- [Canonical Golden Test Vectors](https://github.com/affine-earth/affine-earth/wiki/Canonical-Golden-Test-Vectors): All 12 cross-language golden vectors (`GV-01..GV-12`) with exact expected outputs and `AMB-128` digests.
+
+## Deterministic Fault Gates (`-32501..-32646`)
+
+- [Fault Gate Troubleshooting](https://github.com/affine-earth/affine-earth/wiki/Fault-Gate-Troubleshooting): Root causes and fix commands for `-32501` (float), `-32520` (LLM virus), `-32530` (Wasm SHA), `-32540` (residual), `-32586` (zero denom), `-32587` (overflow), `-32609` (vault mode), `-32625` (VQZ tamper), `-32631..-32637` (VQZ2 queue & `git-affine`), `-32638` (zero-persist), and `-32642..-32646` (Gollum wiki & release conformance).
+
+## Complete Concatenated Reference
+
+- [llms-full.txt](https://affine.earth/llms-full.txt): Complete concatenated architecture, CLI, MCP, corporate licensing, Y2K remediation playbook, fault gates, and 12-vector release validation reference.
