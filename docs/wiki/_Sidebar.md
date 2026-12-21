@@ -13,6 +13,7 @@
 - [WebRTC Streaming Arenas and 12-Stem De-Mix](WebRTC-Streaming-Arenas-And-12Stem-DeMix)
 - [Case Study: World Models, Kinematic Try-On and 12-Stem Autopsy](CaseStudy-World-Models-Kinematic-TryOn-And-12Stem-Autopsy)
 - [PoCoRA GVRM Skeletal Splats and JiT-World Spaces](PoCoRA-GVRM-Skeletal-Splats-And-JiT-World-Spaces)
+- [Exact Decisions API Zero Output Tokens](Exact-Decisions-API-Zero-Output-Tokens)
 
 **Reference**
 - [BigRat and VQbit Reference](BigRat-And-VQbit-Reference)
