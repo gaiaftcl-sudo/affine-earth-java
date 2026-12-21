@@ -1,12 +1,41 @@
-<project xmlns="http://maven.apache.org/POM/4.0.0">
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
-  <groupId>earth.affine</groupId>
+  <groupId>io.github.gaiaftcl-sudo</groupId>
   <artifactId>affine-earth-java</artifactId>
   <version>1.0.0</version>
+  <packaging>jar</packaging>
+
+  <name>Affine.Earth Zero-Float Sovereign vQbit Java SDK</name>
+  <description>Pure zero-float M8 = S4 x C4 algebraic courts, BigRat exact rational arithmetic, and bit-frozen 168,987 B WebAssembly SDK (FLOAT_OPCODES == 0).</description>
+  <url>https://github.com/gaiaftcl-sudo/affine-earth-java</url>
+
+  <licenses>
+    <license>
+      <name>PolyForm Noncommercial License 1.0.0</name>
+      <url>https://polyformproject.org/licenses/noncommercial/1.0.0/</url>
+    </license>
+  </licenses>
+
+  <developers>
+    <developer>
+      <id>gaiaftcl-sudo</id>
+      <name>Richard Gillespie</name>
+      <email>rick_gillespie@affine.earth</email>
+      <organization>Affine.Earth LLC</organization>
+      <organizationUrl>https://affine.earth</organizationUrl>
+    </developer>
+  </developers>
+
+  <scm>
+    <connection>scm:git:git://github.com/gaiaftcl-sudo/affine-earth-java.git</connection>
+    <developerConnection>scm:git:ssh://github.com:gaiaftcl-sudo/affine-earth-java.git</developerConnection>
+    <url>https://github.com/gaiaftcl-sudo/affine-earth-java</url>
+  </scm>
+
   <properties>
     <maven.compiler.release>21</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
   </properties>
-  <developers><developer><email>rick_gillespie@affine.earth</email></developer></developers>
-  <url>https://github.com/affine-earth/affine-earth-java/wiki</url>
 </project>
