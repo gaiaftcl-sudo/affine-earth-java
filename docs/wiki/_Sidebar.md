@@ -14,6 +14,9 @@
 - [Case Study: World Models, Kinematic Try-On and 12-Stem Autopsy](CaseStudy-World-Models-Kinematic-TryOn-And-12Stem-Autopsy)
 - [PoCoRA GVRM Skeletal Splats and JiT-World Spaces](PoCoRA-GVRM-Skeletal-Splats-And-JiT-World-Spaces)
 - [Exact Decisions API Zero Output Tokens](Exact-Decisions-API-Zero-Output-Tokens)
+- [Desktop Co-Pilot Telestrator vs Cloud Computer Use](Desktop-CoPilot-Telestrator-Vs-Cloud-Computer-Use)
+- [Abacus RouteLLM Provider and 3DCodeBench](Abacus-RouteLLM-Provider-And-3DCodeBench)
+- [3D-JEPA and LocAvatar Identity-Lock Autopsy](3D-JEPA-And-LocAvatar-Identity-Lock-Autopsy)
 
 **Reference**
 - [BigRat and VQbit Reference](BigRat-And-VQbit-Reference)
